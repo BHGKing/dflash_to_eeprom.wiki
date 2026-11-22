@@ -1,0 +1,1 @@
+D-Flash to EEPROM is free and open source (BSD-3-Clause). The official download is [https://github.com/BHGKing/dflash_to_eeprom/releases](https://github.com/BHGKing/dflash_to_eeprom/releases). Copyright 2017-2018 Ben van Leeuwen Autotechniek. Copyright 2026 Jose.
